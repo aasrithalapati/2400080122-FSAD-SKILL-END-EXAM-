@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FSAD End Exam - Project Manager</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Project Manager</h1>
+            <p>Insert a new project record and view it by ID.</p>
+        </header>
+
+        <section class="card">
+            <h2>Insert New Project</h2>
+            <form id="projectForm">
+                <label for="name">Name</label>
+                <input id="name" name="name" type="text" placeholder="Project name" required>
+
+                <label for="description">Description</label>
+                <textarea id="description" name="description" rows="3" placeholder="Project description" required></textarea>
+
+                <label for="date">Date</label>
+                <input id="date" name="date" type="date" required>
+
+                <label for="status">Status</label>
+                <select id="status" name="status" required>
+                    <option value="PLANNED">PLANNED</option>
+                    <option value="IN_PROGRESS">IN_PROGRESS</option>
+                    <option value="COMPLETED">COMPLETED</option>
+                </select>
+
+                <label for="client">Client</label>
+                <input id="client" name="client" type="text" placeholder="Client name" required>
+
+                <label for="budget">Budget</label>
+                <input id="budget" name="budget" type="number" step="0.01" placeholder="Project budget" required>
+
+                <button type="submit">Insert Project</button>
+            </form>
+            <div id="insertResult" class="result"></div>
+        </section>
+
+        <section class="card">
+            <h2>View Project By ID</h2>
+            <form id="lookupForm">
+                <label for="lookupId">Project ID</label>
+                <input id="lookupId" type="number" min="1" placeholder="Enter project ID" required>
+                <button type="submit">View Project</button>
+            </form>
+            <div id="viewResult" class="result"></div>
+        </section>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
